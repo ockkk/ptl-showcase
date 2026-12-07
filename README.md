@@ -10,7 +10,7 @@ Clothes, saved inspiration, and outfit ideas often live in different places. PTL
 
 ## Product preview
 
-[Open the product introduction](index.html) · [Watch the screen-preview video](preview.webm)
+[Open the product introduction](https://ockkk.github.io/ptl-showcase/) · [Watch the screen-preview video](https://ockkk.github.io/ptl-showcase/preview.webm)
 
 **Evidence note:** The images below are actual iOS simulator captures from **September 11, 2026**, prepared for the product landing page. They show an earlier build, not the latest stylist interface. The video is a slideshow of these captures, not a live interaction recording. See [MEDIA.md](MEDIA.md).
 
